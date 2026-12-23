@@ -37,9 +37,10 @@ chmod +x .clawish/hooks/session-start.sh
 
 ## Verify checklist
 
+Run the Clawish check with Node.js on PATH. It exercises both session formats.
+
 ```bash
-readlink AGENTS.md CLAUDE.md .cursorrules
-test -x .clawish/hooks/session-start.sh && echo "hook ok"
+.clawish/verify.sh
 bun run build && bun run lint
 ```
 
